@@ -1,0 +1,296 @@
+*{
+    margin: 0px;
+    padding: 0px;
+}
+html{
+    scroll-behavior: smooth;
+}
+.net{
+    display: inline;
+    padding: 20px 0px 20px;
+    margin-left: 120px;
+    width: 150px;
+    height: 40px;
+}
+.bg{
+    background-image: url("./images/bg-image.jpg");
+    height: 740px;
+}
+
+.header{
+    display: flex;
+    justify-content: space-between;
+}
+
+.boxes{
+    display: flex;
+    justify-content: center;
+    padding: 20px 20px 20px 0px;
+    margin: 0px 120px 0px 0px;
+}
+
+.boxes a{   
+    display: flex;
+    margin: 0px 23px 0px 15px;
+    width: 80px;
+    height: 33px;
+    border-radius: 7px;
+    background: rgb(255, 30, 30);
+    color: white;
+    font-size: 16px;
+    justify-content: center;
+    align-items: center;
+    font-weight: bold;
+    text-decoration: none;
+}
+
+.boxes a:hover , .inputbox a:hover {
+    background: rgb(255, 67, 67);
+}
+
+.boxes select{
+    width: 145px;
+    height: 33px;
+    border-radius: 5px;
+    background-color: black;
+    color: white;
+    font-size: 16px;
+    text-align: center;
+}
+
+.heading{
+    margin: 160px auto 0px;
+}
+
+.heading h1{
+    text-align: center;
+    color: white;
+    font-size: 60px;
+    font-weight: bold;
+    font-family: sans-serif;
+}
+
+.heading h2{
+    text-align: center;
+    font-family: sans-serif;
+    margin: 20px auto 35px;
+    color: white;
+    font-weight: bold;
+    font-size: 24px;
+}
+
+.heading p{
+    text-align: center;
+    color: white;
+    font-size: 17px;
+    font-family: sans-serif;
+    font-weight: bold;
+}
+
+.inputbox{
+    display: flex;
+    justify-content: space-evenly;
+    margin: 15px auto 90px;
+    padding: 0px 420px 0px 400px;
+}
+
+.inputbox input{
+    width: 400px;
+    height: 55px;
+    border-radius: 6px;
+    color: white;
+    font-size: 16px;
+    text-indent: 10px;
+    background-color: rgb(35, 33, 33);
+    border: solid 1px silver;
+}
+
+.inputbox a{
+    display: flex;
+    width: 220px;
+    height: 55px;
+    border-radius: 7px;
+    background: rgb(232, 25, 25);
+    color: white;
+    font-size: 25px;
+    font-weight: bold;
+    align-items: center;
+    justify-content: center;
+    font-weight: bold;
+    text-decoration: none;
+}
+
+
+
+.body2{
+    height: 800px;
+    width: 100%;
+    background-color: black;
+}
+
+/* Movies Images */
+.body2head1{
+    display: block;
+    color: white;
+    font-size: 25px;
+    font-weight: bold;
+    font-family: sans-serif;
+    padding: 25px 0px 10px 135px;
+}
+
+.grid1 .images img:hover{
+    cursor: pointer;
+    transform: scale(1.05);
+}
+
+.grid1 .images img{
+    border-radius: 10px;
+    transition: all 0.3s;
+}
+
+.grid1 .images{
+    height: 276px;
+    width: 197px;
+}
+
+.grid1{
+    display: grid;
+    grid-template-columns: auto auto auto auto auto;
+    justify-content: space-evenly;
+    padding: 0px 100px 0px 100px;
+}
+
+/* Content boxes */
+.body2head2{
+    display: block;
+    color: white;
+    font-size: 25px;
+    font-weight: bold;
+    font-family: sans-serif;
+    padding: 70px 0px 20px 140px;
+
+}
+
+.grid2{
+    display: grid;
+    grid-template-columns: auto auto auto auto;
+    justify-content: space-evenly;
+    padding: 0px 100px 0px 100px;
+}
+.content{
+    height: 270px;
+    width: 280px;
+    position: relative;
+    border: solid 1px none;
+    border-radius: 10px;
+    background: linear-gradient(to bottom right,#0f0f1f,#1c1c40,#3d3d70,purple);
+    
+}
+
+.c1 h3, .c2 h3 , .c3 h3 , .c4 h3{
+    font-size: 24px;
+    font-family: sans-serif;
+    font-weight: bold;
+    color: rgb(236, 236, 236);
+    margin: 20px 5px 5px 15px;
+}
+
+.c1 p , .c2 p , .c3 p , .c4 p{
+    color: rgb(164, 163, 163);
+    font-size: 18px;
+    font-family: sans-serif;
+    font-weight: bold;
+    padding: 15px 20px 0px 15px;
+}
+
+/* Fields */
+.field{
+    width: 100%;
+    height: 80px;
+    border: solid 1px none ;
+    background: rgb(43, 41, 41);
+    color: rgb(221, 216, 216);
+    font-size: 22px;
+    text-indent: 20px;
+    display: flex;
+    align-items: center;
+    justify-content: left;
+    font-family: sans-serif;
+    font-weight: bold;
+    margin: 0px 0px 10px;
+}
+
+.body3{
+    background-color: black;
+    display: grid;
+    grid-template-rows: auto auto auto auto auto auto;
+}
+.fieldsets .field:hover{
+    cursor: pointer;
+    background: rgb(62, 62, 62);
+}
+.QnA{
+    display: block;
+    color: rgb(218, 218, 218);
+    font-size: 25px;
+    font-weight: bold;
+    font-family: sans-serif;
+    padding: 30px 0px 20px 130px;
+}
+
+.fieldsets{
+    padding: 0px 130px 0px;
+}
+
+/* Footer part */
+.body4{
+    width: 100%;
+    height: 700px;
+    background-color: black;
+}
+
+.heading2{
+    text-align: center;
+    color: white;
+    font-size: 17px;
+    font-family: sans-serif;
+    font-weight: bold;
+    padding: 80px 0px 0px;
+}
+
+.headh2 a , .head1h2 a{
+    color: silver;
+    font-size: 17px;
+    font-family: sans-serif;
+    text-decoration: none;
+    padding: 0px 0px 40px 130px ;    
+}
+
+.links a{
+    color: silver;
+    font-size: 16px;
+    font-family: sans-serif;
+}
+
+.links a:hover , .headh2 a span:hover, .head1h2 a:hover{
+    color: rgb(235, 235, 235);
+}
+
+.overview{
+    display: grid;
+    grid-template-columns: auto auto auto auto;
+    row-gap: 20px;
+    justify-content: space-between;
+    padding: 40px 300px 70px 130px;
+}
+
+select{
+    width: 145px;
+    height: 33px;
+    border-radius: 5px;
+    background-color: black;
+    color: white;
+    font-size: 16px;
+    text-align: center;
+    margin: 0px 0px 60px 130px;
+}
